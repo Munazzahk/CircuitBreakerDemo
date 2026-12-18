@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Downstream.Api/Downstream.Api.csproj" />
+  <Project Path="Resilience.Api/Resilience.Api.csproj" />
+</Solution>
