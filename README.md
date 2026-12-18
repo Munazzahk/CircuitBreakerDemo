@@ -51,11 +51,9 @@ Circuit Breaker åbner efter 2 fejlede operationer og forbliver åben i 15 sekun
 ### 1. Hent projektet
 
 ```bash
-git clone [INDSÆT GITHUB-LINK]
+git clone https://github.com/Munazzahk/CircuitBreakerDemo.git
 cd CircuitBreakerDemo
 ```
-
-Hvis projektet allerede ligger lokalt, skal du blot åbne projektets rodmappe i terminalen.
 
 ### 2. Start services
 
@@ -74,7 +72,7 @@ Når containerne kører, kan de to services tilgås her:
 - Resilience API: http://localhost:5001/swagger
 - Downstream API: http://localhost:5002/swagger
 
-### 4. Stop projektet
+### 4. Stop projektet når færdig
 
 ```bash
 docker compose down
